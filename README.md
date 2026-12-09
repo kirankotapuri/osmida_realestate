@@ -1,7 +1,6 @@
 # OSMIDA Real Estate Dashboard
 
-- **Live Dashboard:** [https://realestate.osmida.com/](https://realestate.osmida.com/)
-- **Live Site:** [https://home.osmida.com/](https://home.osmida.com/)
+**Live Demo:** [https://realestate.osmida.com/](https://realestate.osmida.com/)
 
 A multi-tenant real estate lead management, WhatsApp automation, and analytics platform built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **Supabase**, and **n8n**.
 
